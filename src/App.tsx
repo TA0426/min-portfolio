@@ -19,7 +19,7 @@ const copy = {
 		education: "Utdanning",
 		educationText: "Kodehode, fullført backend-kurs med C# og .NET.",
 		technologies: "Teknologier brukt i",
-		playGame: "Klikk her for å teste Dungeons and Dragqueens i nettleseren.",
+		playGame: "Klikk her for å teste Terminally Online RPG i nettleseren.",
 	},
 	en: {
 		pageTitle: "Anders | Portfolio",
@@ -37,7 +37,7 @@ const copy = {
 		education: "Education",
 		educationText: "Kodehode, completed backend development course in C# and .NET.",
 		technologies: "Technologies used in",
-		playGame: "Click here to try Dungeons and Dragqueens in your browser.",
+		playGame: "Click here to try Terminally Online RPG in your browser.",
 	},
 };
 
@@ -51,8 +51,8 @@ type Project = {
 
 const projects: Project[] = [
 	{
-		id: "dungeons-and-dragqueens",
-		title: "Dungeons & Dragqueens RPG",
+		id: "terminally-online-rpg",
+		title: "Terminally Online RPG",
 		description: {
 			nb: "Et rollespill i nettleseren der du kan velge karakterer, utstyre dem og utforske dungeons.",
 			en: "A browser RPG where you can choose characters, equip them, and explore dungeons.",
@@ -103,7 +103,7 @@ function ProjectCard({
 					<a className="project-demo-link" href={playUrl}>{text.playGame}</a>
 				)}
 			</div>
-			{id === "dungeons-and-dragqueens" && (
+			{id === "terminally-online-rpg" && (
 				<pre className="dungeon-art" aria-hidden="true">{dungeonDoor}</pre>
 			)}
 		</article>
